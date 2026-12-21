@@ -1,0 +1,104 @@
+tolerance  2.0
+
+#Setting output filetype
+filetype pdb
+
+#Output file name
+output DAPC_DPPC_PPC_Final.pdb
+
+
+#### cylinder syntax x1, y1, z1, dx, dy, dz, R, L (dx=0,, dy=0, dz=1, specify the direction)
+
+#### Lower leaflet ####
+
+structure DPPC-em.pdb
+        number 1154
+        inside box 0 0 0 500 500 22
+        atoms 1
+                below plane 0 0 1 2
+        end atoms
+        atoms 8 12
+                over plane 0 0 1 20
+        end atoms
+end structure
+
+
+structure PPC-em.pdb
+        number 288
+	inside box 0 0 0 500 500 22
+        atoms 1
+                below plane 0 0 1 2
+        end atoms
+        atoms 8
+                over plane 0 0 1 20
+        end atoms
+end structure
+
+structure DAPC-em.pdb
+        number 1442
+        inside box 0 0 0 500 500 22
+        atoms 1
+                below plane 0 0 1 2
+        end atoms
+        atoms 9 14
+                over plane 0 0 1 20
+        end atoms
+end structure
+
+structure CHOL_CG.pdb
+        number 1236
+        inside box 0 0 0 500 500 22
+        atoms 1
+                below plane 0 0 1 4
+        end atoms
+        atoms 7 8
+                over plane 0 0 1 15
+        end atoms
+end structure
+
+#### Upper leaflet #####
+
+structure DPPC-em.pdb
+	number 1154
+        inside box 0 0 22 500 500 44
+        atoms 8 12
+                below plane 0 0 1 24
+        end atoms
+        atoms 1
+                over plane 0 0 1 42
+        end atoms
+end structure
+
+
+structure PPC-em.pdb
+        number 288
+	inside box 0 0 22 500 500 44
+        atoms 8
+                below plane 0 0 1 24
+        end atoms
+        atoms 1
+                over plane 0 0 1 42
+        end atoms
+end structure
+
+structure DAPC-em.pdb
+	number 1442
+	inside box 0 0 22 500 500 44
+	atoms 9 14
+		below plane 0 0 1 24 
+	end atoms
+	atoms 1
+		over plane 0 0 1 42
+	end atoms
+end structure
+
+structure CHOL_CG.pdb
+	number 1236
+	inside box 0 0 22 500 500 44
+	atoms 7 8
+		below plane 0 0 1 29 
+	end atoms
+	atoms 1
+		over plane 0 0 1 40
+	end atoms
+end structure
